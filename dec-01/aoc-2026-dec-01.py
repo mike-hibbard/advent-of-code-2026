@@ -31,6 +31,11 @@ data = """57
 43
 76"""
 
+# Actual data
+data_file = open("dec-01/puzzle-input.txt", "r")
+data = data_file.read()
+data_file.close()
+
 # 1. Put the data into a list.
 indentifiers_list = data.splitlines()
 #print(indentifiers_list)
@@ -48,13 +53,8 @@ for ui in unique_identifiers:
 
 # Sort the list 
 identifiers_count.sort(key=lambda i: (i[1], i[0]), reverse=True)
-print(identifiers_count)    
+#print(identifiers_count)    
 
 # 4. Find the product of the first 3 items in the new list.
 answer = identifiers_count[0][0] * identifiers_count[1][0] * identifiers_count[2][0]
-print(answer)
-
-# Actual data
-#data_file = open("puzzle-input.txt", "r")
-#data = data_file.read()
-#data_file.close()
+print(f"Part One:  {answer}")
