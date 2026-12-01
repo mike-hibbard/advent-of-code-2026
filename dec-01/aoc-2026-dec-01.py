@@ -56,5 +56,17 @@ identifiers_count.sort(key=lambda i: (i[1], i[0]), reverse=True)
 #print(identifiers_count)    
 
 # 4. Find the product of the first 3 items in the new list.
-answer = identifiers_count[0][0] * identifiers_count[1][0] * identifiers_count[2][0]
-print(f"Part One:  {answer}")
+answer1 = identifiers_count[0][0] * identifiers_count[1][0] * identifiers_count[2][0]
+print(f"Part One:  {answer1}")
+
+"""
+Part 2 - Recipe
+1. As above, just change the sort to be asc.
+
+"""
+
+# Sort the list, no reverse
+identifiers_count.sort(key=lambda i: (i[1], i[0]))
+
+answer2 = identifiers_count[0][0] * identifiers_count[1][0] * identifiers_count[2][0]
+print(f"Part One:  {answer2}")
