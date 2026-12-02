@@ -11,9 +11,9 @@ data = "obbvb"
 
 
 # Actual data
-#data_file = open("puzzle-input.txt", "r")
-#data = data_file.read()
-#data_file.close()
+data_file = open("dec-02/puzzle-input.txt", "r")
+data = data_file.read()
+data_file.close()
 
 
 """Solution"""
